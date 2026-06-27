@@ -1,12 +1,7 @@
-import { useState, type ReactNode } from 'react';
+import { useState } from 'react';
 import "../style/collapse.scss"
 
-interface CollapseProps {
-  title: string;
-  content: ReactNode;
-}
-
-export default function Collapse({ title, content }: CollapseProps) {
+export default function Collapse({ title, content }) {
   const [isOpen, setIsOpen] = useState(false);
   const arrow = "../assets/arrow.svg"
 

@@ -1,11 +1,7 @@
 import { useState } from 'react';
 import '../style/carroussel.scss';
 
-interface CarouselProps {
-  images: string[];
-}
-
-export default function Carousel({ images }: CarouselProps) {
+export default function Carousel({ images }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const imagesCount = images.length;
   const arrowLeft = "../assets/arrow-left.svg"

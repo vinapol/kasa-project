@@ -1,8 +1,4 @@
-interface BannerProps{
-    image:string;
-    title:string
-}
-export default function Banner ({image,title}:BannerProps){
+export default function Banner ({image,title}){
     return(
         <div className="home-banner">
             <img src={image} alt="home banner image" />

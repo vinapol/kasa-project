@@ -1,12 +1,7 @@
-import type { Property } from "../types/property";
 import { Link } from "react-router-dom";
 import "../style/card.scss";
 
-interface CardProps {
-  property: Property;
-}
-
-export default function Card({ property }: CardProps) {
+export default function Card({ property }) {
   return (
     <Link to={`/logement/${property.id}`} className="card">
       <article className="card">

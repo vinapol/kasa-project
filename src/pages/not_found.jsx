@@ -10,7 +10,7 @@ export default function NotFound() {
       <div className="body">
       <h1>404</h1>
       <p>Oups! La page que vous demandez n'existe pas.</p>
-      <NavLink to="/"  className={({ isActive }) => (isActive ? "active" : "")}>Retourner sur la page d’accueil</NavLink>
+      <NavLink to="/" className={({ isActive }) => (isActive ? "active" : "")}>Retourner sur la page d'accueil</NavLink>
       </div>
       <Footer />
     </div>

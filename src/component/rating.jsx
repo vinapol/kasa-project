@@ -1,11 +1,7 @@
 import { FaStar } from 'react-icons/fa';
 import '../style/rating.scss';
 
-interface RatingProps {
-  score: string | number;
-}
-
-export default function Rating({ score }: RatingProps) {
+export default function Rating({ score }) {
   const rating = Number(score);
   const stars = [1, 2, 3, 4, 5];
 
