@@ -14,7 +14,7 @@ export default function Home() {
     <div>
       <div className="home-container">
         <Navbar />
-        <Banner image="../assets/home-banner.jpg" title="Chez vous, partout et ailleurs" />
+        <Banner image="/assets/home-banner.jpg" title="Chez vous, partout et ailleurs" />
         
         <div className="home-gallery">
           {properties.map((logement) => (

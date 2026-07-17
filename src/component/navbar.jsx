@@ -4,7 +4,7 @@ import "../style/navbar.scss";
 export default function Navbar() {
   return (
     <nav className="header">
-      <img src="../assets/logo.svg" alt="Logo Kasa" className="header__logo" />
+      <img src="/assets/logo.svg" alt="Logo Kasa" className="header__logo" />
       
       <div className="header__nav">
         <NavLink to="/" className={({ isActive }) => (isActive ? "active" : "")}>

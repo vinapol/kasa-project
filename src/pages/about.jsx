@@ -8,7 +8,7 @@ export default function About() {
     <div>
       <div className="home-container">
         <Navbar />
-        <Banner image="../assets/about-banner.jpg" title=" " />
+        <Banner image="/assets/about-banner.jpg" title=" " />
         <Collapse
           title="Fiabilité"
           content="Les annonces postées sur Kasa garantissent une fiabilité totale. Les photos sont conformes aux logements, et toutes les informations sont régulièrement vérifiées par nos équipes."

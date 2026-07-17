@@ -3,7 +3,7 @@ import "../style/collapse.scss"
 
 export default function Collapse({ title, content }) {
   const [isOpen, setIsOpen] = useState(false);
-  const arrow = "../assets/arrow.svg"
+  const arrow = "/assets/arrow.svg"
 
   return (
     <div className="collapse">
@@ -17,7 +17,7 @@ export default function Collapse({ title, content }) {
       </div>
       {isOpen && (
         <div className="collapse__content">
-          <p>{content}</p>
+          {content}
         </div>
       )}
     </div>

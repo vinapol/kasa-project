@@ -4,8 +4,8 @@ import '../style/carroussel.scss';
 export default function Carousel({ images }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const imagesCount = images.length;
-  const arrowLeft = "../assets/arrow-left.svg"
-  const arrowRight = "../assets/arrow-right.svg"
+  const arrowLeft = "/assets/arrow-left.svg"
+  const arrowRight = "/assets/arrow-right.svg"
 
   const nextSlide = () => {
     setCurrentIndex((prev) => (prev === imagesCount - 1 ? 0 : prev + 1));
